@@ -10,8 +10,8 @@ user_0 = {
 }
 
 user_1 = {
-    'username' : 'mckenzie',
-    'password' : 'mckenziepassword'
+    'username' : 'kyledaboss',
+    'password' : 'kylepassword'
 }
 
 user_2 = {
