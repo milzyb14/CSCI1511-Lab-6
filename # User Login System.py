@@ -32,4 +32,14 @@ user_4 = {
 
 users = [user_0, user_1, user_2, user_3, user_4]
 
-
+for user in users:
+    username = input("Enter your username: ")
+    password = input("Enter your password: ")
+    
+    if 'username' not in user:
+        print("Error: User not found.")
+        break
+    else: print("Please enter your password: ")
+    if password != user['password']:
+        print("Error: Incorrect password. You have three remaining attempts.")
+        break
