@@ -24,5 +24,11 @@ user_3 = {
     'password' :
 }
 
-users = [user_0, user_1, user_2, user_3]
+user_4 = {
+    'username' : 'Guest',
+    'password' : 'Guest'
+}
+
+users = [user_0, user_1, user_2, user_3, user_4]
+
 
