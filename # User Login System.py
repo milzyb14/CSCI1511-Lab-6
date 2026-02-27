@@ -5,27 +5,28 @@
 # 02-27-2026
 
 user_0 = {
-    'username' : 
-    'password' :
+    'username' : 'milzyb14',
+    'password' : 'myrealpassword'
 }
 
 user_1 = {
-    'username' :
-    'password' :
+    'username' : 'mckenzie',
+    'password' : 'mckenziepassword'
 }
 
 user_2 = {
-    'username' :
-    'password' :
+    'username' : 'mikepen',
+    'password' : 'mikepen453'
 }
 
 user_3 = {
-    'username' :
-    'password' :
+    'username' : 'Barack Obama',
+    'password' : 'bigprezzz'
 }
 
+
 user_4 = {
-    'username' : 'Guest',
+    'username' : 'TempUser',
     'password' : 'Guest'
 }
 
