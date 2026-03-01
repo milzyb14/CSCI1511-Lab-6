@@ -13,4 +13,22 @@ users = {
 
 username = input('Enter username: ')
 
-  
+if username not in users: 
+    print('User not found. Exciting.')
+else:
+    attempts = 0
+    while attempts < 3:
+        password = input('Enter password:')
+        if username == 'guest':
+            security_level = 'Guest acesss'
+        else: 
+            security_access = 'Security Level 1'
+
+            print (f'\nWelcome, {username}! You have {security_access}.')
+            break
+        else:
+            attempts += 1
+            if attempts == 3:
+                print('Too many failed attempts. Access denied.')
+            else:
+                print('Access Denied.')
