@@ -15,7 +15,7 @@ print('\nWelcome to the User Login System!')
 username = input('\nEnter username: ')
 
 if username not in users: 
-    print('User not found. Exiting.')
+    print('\nUser not found. Exiting.')
 else:
     # Allows user to enter password up to 3 times.
     attempts = 0
