@@ -4,42 +4,34 @@
 #   using a dictionary to store usernames and passwords.
 # 02-27-2026
 
-user_0 = {
-    'username' : 'milzyb14',
-    'password' : 'myrealpassword'
+users = {
+
+    'myles': {
+        'username' : 'milzyb14',
+        'password' : 'myrealpassword'
+    },
+
+    'kyle': {
+        'username' : 'kyledaboss',
+        'password' : 'kylepassword'
+    },
+
+    'mike': {
+        'username' : 'mikepen',
+        'password' : 'mikepen453'
+    },
+
+    'barack': {
+        'username' : 'Barack Obama',
+        'password' : 'bigprezzz'
+    },
+
+    'temp': {
+        'username' : 'TempUser',
+        'password' : 'Guest'
+    }
 }
 
-user_1 = {
-    'username' : 'kyledaboss',
-    'password' : 'kylepassword'
-}
-
-user_2 = {
-    'username' : 'mikepen',
-    'password' : 'mikepen453'
-}
-
-user_3 = {
-    'username' : 'Barack Obama',
-    'password' : 'bigprezzz'
-}
 
 
-user_4 = {
-    'username' : 'TempUser',
-    'password' : 'Guest'
-}
-
-users = [user_0, user_1, user_2, user_3, user_4]
-
-for user in users:
-    username = input("Enter your username: ")
-    password = input("Enter your password: ")
-    
-    if 'username' not in user:
-        print("Error: User not found.")
-        break
-    else: print("Please enter your password: ")
-    if password != user['password']:
-        print("Error: Incorrect password. You have three remaining attempts.")
-        break
+  
