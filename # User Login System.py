@@ -20,11 +20,11 @@ else:
     while attempts < 3:
         password = input('Enter password:')
         if username == 'guest':
-            security_level = 'Guest acesss'
+            security_level = 'Guest access'
         else: 
-            security_access = 'Security Level 1'
+            security_level = 'Security Level 1'
 
-            print (f'\nWelcome, {username}! You have {security_access}.')
+            print (f'\nWelcome, {username}! You have {security_level}.')
             break
         else:
             attempts += 1
