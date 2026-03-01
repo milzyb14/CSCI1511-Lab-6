@@ -32,3 +32,4 @@ else:
                 print('Too many failed attempts. Access denied.')
             else:
                 print('Access Denied.')
+                exit()
