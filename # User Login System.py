@@ -17,6 +17,7 @@ username = input('\nEnter username: ')
 if username not in users: 
     print('User not found. Exiting.')
 else:
+    # Allows user to enter password up to 3 times.
     attempts = 0
     while attempts < 3:
         password = input('Enter password: ')
@@ -35,3 +36,4 @@ else:
                 print('Too many failed attempts. Access denied.')
             else:
                 print('Access Denied.')
+                exit()
