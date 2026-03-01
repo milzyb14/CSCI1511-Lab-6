@@ -33,5 +33,15 @@ users = {
 }
 
 
+for user in users.items():
+    print("Please enter your username: ")
+    username = input()
+    if username not in users:
+        print("Error: Username not found.")
+    else:       
+        print("Please enter your password: ")
+        password = input()
 
+
+    
   
