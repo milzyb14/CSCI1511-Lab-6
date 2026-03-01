@@ -11,18 +11,21 @@ users = {
    'jsmith' : 'MyPass99',
    }
 
-username = input('Enter username: ')
+print('\nWelcome to the User Login System!')
+username = input('\nEnter username: ')
 
 if username not in users: 
-    print('User not found. Exciting.')
+    print('User not found. Exiting.')
 else:
     attempts = 0
     while attempts < 3:
-        password = input('Enter password:')
-        if username == 'guest':
-            security_level = 'Guest access'
-        else: 
-            security_level = 'Security Level 1'
+        password = input('Enter password: ')
+
+        if password == users[username]:
+            if username == 'guest':
+                security_level = 'Guest access'
+            else: 
+                security_level = 'Security Level 1'
 
             print (f'\nWelcome, {username}! You have {security_level}.')
             break
@@ -32,4 +35,3 @@ else:
                 print('Too many failed attempts. Access denied.')
             else:
                 print('Access Denied.')
-                exit()
