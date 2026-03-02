@@ -36,4 +36,5 @@ else:
                 print('Too many failed attempts. Access denied.')
             else:
                 print('Access Denied.')
+                # Exits the program after 3 failed attempts.
                 exit()
