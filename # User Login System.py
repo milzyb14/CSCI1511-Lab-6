@@ -21,7 +21,7 @@ else:
     attempts = 0
     while attempts < 3:
         password = input('Enter password: ')
-
+        # Checks if the entered password matches the stored password for the username.
         if password == users[username]:
             if username == 'guest':
                 security_level = 'Guest access'
@@ -37,4 +37,4 @@ else:
             else:
                 print('Access Denied.')
                 # Exits the program after 3 failed attempts.
-                exit()
+                exit() 
